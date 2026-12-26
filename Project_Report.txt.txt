@@ -1,0 +1,91 @@
+# MATHLAB AI
+## Project Technical Report
+
+### 1. Introduction
+MathLab AI is an offline, menu-driven mathematical computing and learning application developed using C++. It provides mathematical calculation, equation solving, statistical analysis, number theory operations, matrix calculations, learning assistance, and automated testing.
+
+### 2. Problem Statement
+Students often use separate tools for mathematical calculations and learning. MathLab AI aims to bring several commonly used mathematical tools together in one application.
+
+### 3. Project Objectives
+- Develop an interactive mathematical application.
+- Implement mathematical algorithms using C++.
+- Provide learning and practice facilities.
+- Store calculation history using file handling.
+- Support TXT and CSV report exports.
+- Validate important functions through automated tests.
+
+### 4. System Modules
+1. Scientific Calculator
+2. Algebra Solver
+3. Statistics and Data Analysis
+4. Number Theory Toolkit
+5. Matrix Calculator
+6. AI Math Assistant
+7. Learning and Practice
+8. Calculation History
+9. Automated System Testing
+10. Project Information and Help
+
+### 5. Development Technologies
+- Language: C++
+- IDE: Dev-C++
+- Standard Libraries: iostream, vector, string, algorithm, cmath, fstream
+- Data Storage: Local text file
+- Export Formats: TXT and CSV
+
+### 6. Important Algorithms
+- Euclidean Algorithm for GCD
+- Prime Number Checking
+- Quadratic Formula
+- Mean, Median, Mode and Variance
+- Matrix Multiplication
+- Matrix Transpose
+- Recursive Determinant Calculation
+- Fibonacci Sequence Generation
+
+### 7. AI Assistant
+The current assistant uses predefined explanations, rule-based processing, mathematical algorithms, and selected natural-language input patterns.
+
+It is an offline intelligent-assistance component and is not currently connected to a generative AI model.
+
+### 8. Data Management
+Calculation history is saved locally in the database folder. Users can view, clear, and export their calculation records.
+
+### 9. Testing and Validation
+The application includes an automated testing module containing 11 test cases.
+
+The tests cover:
+- Prime number checking
+- GCD calculations
+- Square root calculations
+- Algebra-related calculations
+- Statistical calculations
+- Matrix determinant
+- Power calculation
+
+The developer executed the automated tests and observed a PASS result.
+
+### 10. Limitations
+- The application currently uses a console interface.
+- Natural-language input supports selected expressions only.
+- The AI assistant is rule-based rather than generative.
+- Advanced symbolic mathematics is not yet implemented.
+- Matrix determinant supports small square matrices.
+
+### 11. Future Scope
+- Generative AI integration
+- Graphical user interface
+- Mathematical graph visualization
+- Advanced equation solving
+- Expanded natural-language processing
+- More automated test cases
+- Learning progress analytics
+
+### 12. Conclusion
+MathLab AI demonstrates the practical use of C++ programming, mathematical algorithms, modular software development, file handling, and software testing to build an educational mathematical computing system.
+
+**Project Name:** MathLab AI  
+**Project Category:** Educational Software  
+**Programming Language:** C++  
+**Application Type:** Offline Console Application

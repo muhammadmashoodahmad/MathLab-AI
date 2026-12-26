@@ -1,0 +1,81 @@
+# MATHLAB AI
+## Project Demonstration Guide
+
+### 1. Introduction
+
+Good morning. Today, I am presenting my project, MathLab AI — an Intelligent Mathematics Learning and Problem-Solving System developed using C++.
+
+The purpose of this project is to combine mathematical calculations, problem-solving, learning assistance, and data analysis in one application.
+
+### 2. Demonstration Plan
+
+**Demo 1: Scientific Calculator**
+
+- Open Scientific Calculator.
+- Demonstrate addition: 25 + 15.
+- Show the result.
+- Demonstrate square root: 81.
+
+**Demo 2: Algebra Solver**
+
+- Open Algebra Solver.
+- Select Linear Equation.
+- Enter a = 2 and b = -10.
+- Show the solution x = 5.
+
+**Demo 3: Statistics**
+
+- Open Statistics & Data Analysis.
+- Enter values: 10, 20, 30, 40, 50.
+- Demonstrate mean, median, and standard deviation.
+
+**Demo 4: Number Theory**
+
+- Open Number Theory Toolkit.
+- Calculate GCD of 48 and 60.
+- Show the result: 12.
+
+**Demo 5: Matrix Calculator**
+
+- Demonstrate a 2x2 matrix operation.
+- Show the resulting matrix.
+
+**Demo 6: AI Math Assistant**
+
+- Open AI Math Assistant.
+- Demonstrate the formula assistant.
+- Demonstrate a supported natural-language query.
+
+**Demo 7: Calculation History**
+
+- Open Calculation History.
+- Show previously saved calculations.
+- Demonstrate TXT or CSV export.
+
+**Demo 8: Automated Testing**
+
+- Open Automated System Tests.
+- Run all tests.
+- Show the PASS/FAIL summary.
+
+### 3. Technical Highlights
+
+- Modular C++ programming
+- Mathematical algorithms
+- Vector-based data handling
+- File handling and persistent history
+- Input validation
+- TXT and CSV report generation
+- Automated testing
+
+### 4. Current AI Implementation
+
+The current AI Math Assistant is an offline rule-based mathematical assistant. It does not currently use a generative AI model.
+
+### 5. Conclusion
+
+MathLab AI demonstrates my practical understanding of C++ programming, mathematical problem-solving, algorithms, file handling, and software testing.
+
+I plan to improve the application further through graphical visualization, advanced mathematical features, and future AI integration.
+
+Thank you.
