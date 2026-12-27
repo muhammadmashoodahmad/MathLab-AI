@@ -11,102 +11,60 @@ The system combines mathematical algorithms, interactive learning tools, calcula
 
 ## 2. Main Features
 
-1. **Scientific Calculator**
-   - Basic arithmetic operations
-   - Power and square root
-   - Percentage calculations
-   - Trigonometric functions
-   - Logarithms and factorials
-
-2. **Algebra Solver**
-   - Linear equations
-   - Quadratic equations
-   - Discriminant calculation
-   - Real and complex roots
-
-3. **Statistics & Data Analysis**
-   - Mean, median, and mode
-   - Minimum and maximum
-   - Range
-   - Population variance and standard deviation
-   - Sorted datasets
-
-4. **Number Theory Toolkit**
-   - Prime number checking
-   - Greatest Common Divisor (GCD)
-   - Least Common Multiple (LCM)
-   - Factor calculation
-   - Fibonacci sequence
-
-5. **Matrix Calculator**
-   - Matrix addition and subtraction
-   - Matrix multiplication
-   - Matrix transpose
-   - Determinant calculation
-
-6. **AI Math Assistant**
-   - Mathematical learning assistant
-   - Step-by-step equation solving
-   - Formula reference
-   - Natural-language mathematical input
-   - Answer verification
-
-7. **Learning & Practice**
-   - Easy, Medium, and Hard difficulty levels
-   - Random mathematical questions
-   - Instant answer feedback
-
-8. **Calculation History**
-   - Automatic history storage
-   - View previous calculations
-   - Clear history
-   - Export reports to TXT and CSV
-
-9. **Automated Testing**
-   - Mathematical function tests
-   - Prime and GCD validation
-   - Algebra and statistics tests
-   - Matrix determinant tests
-   - Pass/Fail test report
+1. **Scientific Calculator** — Arithmetic, powers, roots, percentages, trigonometry, logarithms, and factorials.
+2. **Algebra Solver** — Linear and quadratic equations, discriminants, and real or complex roots.
+3. **Statistics & Data Analysis** — Mean, median, mode, range, variance, standard deviation, and sorted datasets.
+4. **Number Theory Toolkit** — Prime checking, GCD, LCM, factors, and Fibonacci sequence.
+5. **Matrix Calculator** — Addition, subtraction, multiplication, transpose, and determinant.
+6. **AI Math Assistant** — Offline rule-based mathematical assistance, formula reference, selected natural-language queries, and answer verification.
+7. **Learning & Practice** — Random mathematical questions with different difficulty levels and instant feedback.
+8. **Calculation History** — Local history storage, viewing, clearing, and TXT/CSV export.
+9. **Automated Testing** — Built-in mathematical function tests with Pass/Fail results.
 
 ## 3. Technologies Used
 
 - Programming Language: C++
-- Standard Libraries: iostream, vector, string, algorithm, cmath, fstream and others
 - Development Environment: Dev-C++
-- Data Storage: Text files
-- Report Formats: TXT and CSV
+- Standard Libraries: iostream, vector, string, algorithm, cmath, fstream, and others
+- Data Storage: Local text files
+- Export Formats: TXT and CSV
 
-## 4. Project Architecture
+## 4. Project Screenshots
 
-The application follows a modular, menu-driven architecture.
+### Main Menu
+![MathLab AI Main Menu](assets/01_Main_Menu.png)
 
-Each mathematical feature is implemented as a separate module or group of functions. The main menu provides navigation between modules.
+### Scientific Calculator
+![Scientific Calculator](assets/02_Scientific_Calculator.png)
 
-## 5. Data Storage
+### AI Math Assistant
+![AI Math Assistant](assets/03_AI_Math_Assistant.png)
 
-Calculation history is stored locally in a text file.
+### Automated System Tests
+![Automated Tests](assets/04_Automated_Tests.png)
 
-The application also supports exporting calculation records into:
+### Calculation History
+![Calculation History](assets/05_Calculation_History.png)
 
-- TXT reports
-- CSV reports
+## 5. Project Architecture
 
-The core application does not require an internet connection.
+The application follows a menu-driven architecture. Its mathematical features are implemented through separate functions and logical modules, with navigation provided by the main menu.
 
-## 6. AI Approach and Limitations
+## 6. Data Storage
+
+Calculation history is stored locally in a text file. Users can view previous calculations and export records into TXT and CSV formats.
+
+The core application works offline. The database folder must exist for history storage and report exports.
+
+## 7. AI Approach and Limitations
 
 The current AI Math Assistant uses offline rule-based logic and mathematical algorithms.
 
-It supports selected mathematical queries and provides predefined learning explanations.
+It supports selected mathematical queries and predefined learning explanations. It is not currently connected to a generative AI model or external AI API.
 
-It is not currently connected to a generative AI language model or an external AI API.
+## 8. Automated Testing
 
-## 7. Testing
-
-The project includes an automated testing module.
-
-It checks selected mathematical operations, including:
+The project includes an internal automated testing module that checks selected mathematical operations, including:
 
 - Prime number validation
 - GCD calculations
@@ -116,46 +74,46 @@ It checks selected mathematical operations, including:
 - Matrix determinant calculations
 - Power calculations
 
-The testing module displays the total number of tests, passed tests, failed tests, and success rate.
-
-## 8. Project Structure
-
-```text
-MATHLAB AI/
-│
-├── src/
-│   └── MathLab_Main_Menu.cpp
-│
-├── include/
-├── modules/
-├── database/
-├── tests/
-├── documentation/
-├── assets/
-└── README.md
-```
+The module reports total tests, passed tests, failed tests, and success rate.
 
 ## 9. How to Run
 
-1. Open `MathLab_Main_Menu.cpp` in Dev-C++.
-2. Select a compatible C++ compiler standard.
+1. Open `src/MathLab_Main_Menu.cpp` in Dev-C++.
+2. Select a compatible C++11 or later compiler standard.
 3. Compile and run the program.
 4. Navigate through the main menu.
 5. Select option 9 to run automated system tests.
 
 The `database` folder must exist for history storage and report exports.
 
-## 10. Future Improvements
+## 10. Project Structure
 
-- Integration with a generative AI service
+```text
+MathLab-AI/
+├── assets/
+│   ├── 01_Main_Menu.png
+│   ├── 02_Scientific_Calculator.png
+│   ├── 03_AI_Math_Assistant.png
+│   ├── 04_Automated_Tests.png
+│   └── 05_Calculation_History.png
+├── src/
+│   └── MathLab_Main_Menu.cpp
+├── Project_Demo_Guide.txt
+├── Project_Report.txt
+└── README.md
+```
+
+## 11. Future Improvements
+
+- Generative AI integration
 - Graphical user interface
 - Advanced mathematical equation solving
 - Graph plotting and visualization
-- More comprehensive automated tests
+- Expanded automated testing
 - Advanced learning analytics
-- Expanded natural-language processing
+- Improved natural-language processing
 
-## 11. Learning Outcomes
+## 12. Learning Outcomes
 
 This project demonstrates practical application of:
 
@@ -169,7 +127,7 @@ This project demonstrates practical application of:
 - Software testing
 - Menu-driven application design
 
-## 12. Conclusion
+## 13. Conclusion
 
 MathLab AI demonstrates how programming and mathematical concepts can be combined to develop an interactive educational computing system.
 
@@ -180,4 +138,5 @@ The project aims to make mathematical calculations, learning, and practice more 
 **Project:** MathLab AI  
 **Category:** Educational Software / Mathematical Computing  
 **Language:** C++  
-**Platform:** Windows Console Application
+**Platform:** Windows Console Application  
+**Status:** Completed Working Prototype
